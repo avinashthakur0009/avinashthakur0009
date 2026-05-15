@@ -1,16 +1,34 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**avinashthakur0009/avinashthakur0009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Android Developer | 🌐 Full Stack Developer | 🐍 Python Developer  
+🤖 AI Enthusiast | ⚡ Workflow Automation Builder
 
-Here are some ideas to get you started:
+Passionate about building real-world software products that solve practical problems.  
+Currently focused on Android development, scalable full stack applications, AI-powered systems, and automation workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 What I Work With
+- 📱 Android App Development
+- 🌐 Full Stack Web Development
+- 🐍 Python Development
+- 🤖 AI Integrations & AI Tools
+- ⚡ Workflow Automations (n8n, APIs, Bots)
+- 🖥️ Desktop Application Development
+- ☁️ Backend Systems & Databases
+
+### 🚀 Current Projects
+- 🧾 **AccuraBill** — Desktop billing software inspired by Tally
+- ♟️ **Chess Game** — Desktop Chess Game built using Python & Tkinter with interactive GUI and game logic
+- 🤖 AI automation systems & productivity tools
+
+### 📚 Currently Learning
+- Advanced Android Architecture
+- Scalable Backend Systems
+- AI Agents & Automations
+- System Design & Operating Systems
+
+### 🎯 Goal
+To build impactful software products and innovative tech systems that scale globally.
+
+---
+
+⭐ Turning ideas into real products through code.
