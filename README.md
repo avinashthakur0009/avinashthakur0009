@@ -17,7 +17,8 @@ Currently focused on Android development, scalable full stack applications, AI-p
 
 ### 🚀 Current Projects
 - 🧾 **AccuraBill** — Desktop billing software inspired by Tally
-- ♟️ **Chess Game** — Desktop Chess Game built using Python & Tkinter with interactive GUI and game logic
+- ♟️ **Chess Game** — Interactive chess application built using Python & Tkinter
+- 🎵 **MyTunes** — Music streaming app like Spotify where users can upload songs, stream music, and search songs directly from YouTube
 - 🤖 AI automation systems & productivity tools
 
 ### 📚 Currently Learning
